@@ -1,0 +1,28 @@
+{
+  "fileKey": "XUr1cf1UHrrqnP2UUzrdDa",
+  "sessionId": "a9391896-f499-467d-9b70-e10344fd489d",
+  "screens": {
+    "home": "934:1526",
+    "completed": "1307:3904",
+    "empty": "607:16935",
+    "spaces": "364:73",
+    "space": "422:75",
+    "progress": "365:74",
+    "sessions": "367:72",
+    "invite": "1164:2550",
+    "sent": "1164:2736",
+    "history": "1244:2847",
+    "preview": "433:275",
+    "discovery": "433:179",
+    "community": "428:232",
+    "focusComplete": "1294:3161"
+  },
+  "refreshed": "2026-10-27",
+  "latestRefresh": [
+    "home",
+    "completed",
+    "spaces",
+    "space",
+    "focusComplete"
+  ]
+}

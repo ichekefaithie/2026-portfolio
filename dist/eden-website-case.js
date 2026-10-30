@@ -1,0 +1,6 @@
+(()=>{
+ const desktop=document.querySelector('[data-web-desktop-screen]');
+ document.querySelectorAll('[data-web-desktop]').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('[data-web-desktop]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));const view=button.dataset.webDesktop;desktop.src=view==='routines'?'mockups/eden-routines.jpg':`eden-web-screens/desktop-${view}.webp`;desktop.alt={home:'Eden desktop website home with video hero and product categories',products:'Eden desktop catalogue with filters, product details and add-to-bag controls',routines:'Eden desktop suggested routine cards'}[view];}));
+ const mobile=document.querySelector('[data-web-mobile-screen]');
+ document.querySelectorAll('[data-web-mobile]').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('[data-web-mobile]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));mobile.src=`eden-web-screens/mobile-${button.dataset.webMobile}.webp`;mobile.alt=button.dataset.webMobile==='home'?'Eden mobile website home with compact navigation and category shelf':'Eden mobile website catalogue with search above filters and two-column product grid';}));
+})();

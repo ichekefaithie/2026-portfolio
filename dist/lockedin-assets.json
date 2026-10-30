@@ -1,0 +1,13 @@
+{
+  "note": "Replace these exports after screen revisions. Motion crops and tap positions are authored in lockedin-motion.js in original 390px-wide Figma coordinates.",
+  "screens": {
+    "home": { "src": "locked-home.png", "height": 1727, "alt": "Home with today's tasks, tomorrow planning and active Spaces" },
+    "completed": { "src": "locked-completed.png", "height": 1625, "alt": "Completed tasks view" },
+    "spaces": { "src": "locked-spaces.png", "height": 1103, "alt": "Personal Spaces and public Spaces to explore" },
+    "progress": { "src": "locked-progress.png", "height": 1613, "alt": "Personal progress, completion history and milestones" },
+    "space": { "src": "locked-spacehome.png", "height": 1693, "alt": "A Space with shared tasks and a weekly leaderboard" },
+    "invite": { "src": "locked-invite.png", "height": 940, "alt": "Invite people by email" },
+    "sent": { "src": "locked-invite-sent.png", "height": 940, "alt": "Pending invitations and confirmation feedback" },
+    "sessions": { "src": "locked-sessions.png", "height": 1166, "alt": "Focus sessions with a task and timer" }
+  }
+}

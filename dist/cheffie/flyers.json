@@ -1,0 +1,182 @@
+[
+  {
+    "id": "Week-1-33",
+    "series": "food",
+    "week": 1,
+    "title": "Smoky Party Jollof",
+    "src": "cheffie/Week-1-33.webp",
+    "thumb": "cheffie/Week-1-33-preview-720.webp",
+    "display": "cheffie/Week-1-33-display.webp"
+  },
+  {
+    "id": "wk-2-32",
+    "series": "food",
+    "week": 2,
+    "title": "Birria",
+    "src": "cheffie/wk-2-32.webp",
+    "thumb": "cheffie/wk-2-32-preview-720.webp",
+    "display": "cheffie/wk-2-32-display.webp"
+  },
+  {
+    "id": "wk-3-35",
+    "series": "food",
+    "week": 3,
+    "title": "Xiao Long Bao",
+    "src": "cheffie/wk-3-35.webp",
+    "thumb": "cheffie/wk-3-35-preview-720.webp",
+    "display": "cheffie/wk-3-35-display.webp"
+  },
+  {
+    "id": "wk-4-34",
+    "series": "food",
+    "week": 4,
+    "title": "Sfogliatella",
+    "src": "cheffie/wk-4-34.webp",
+    "thumb": "cheffie/wk-4-34-preview-720.webp",
+    "display": "cheffie/wk-4-34-display.webp"
+  },
+  {
+    "id": "Week-1-36",
+    "series": "craft",
+    "week": 1,
+    "title": "Fourteen minutes on the pass",
+    "src": "cheffie/Week-1-36.webp",
+    "thumb": "cheffie/Week-1-36-preview-720.webp",
+    "display": "cheffie/Week-1-36-display.webp"
+  },
+  {
+    "id": "wk-2-37",
+    "series": "craft",
+    "week": 2,
+    "title": "Four ingredients, a longer prep list",
+    "src": "cheffie/wk-2-37.webp",
+    "thumb": "cheffie/wk-2-37-preview-720.webp",
+    "display": "cheffie/wk-2-37-display.webp"
+  },
+  {
+    "id": "wk-3-38",
+    "series": "craft",
+    "week": 3,
+    "title": "Comfort food, fine dining precision",
+    "src": "cheffie/wk-3-38.webp",
+    "thumb": "cheffie/wk-3-38-preview-720.webp",
+    "display": "cheffie/wk-3-38-display.webp"
+  },
+  {
+    "id": "wk-4-39",
+    "series": "craft",
+    "week": 4,
+    "title": "Zero waste, kitchen discipline",
+    "src": "cheffie/wk-4-39.webp",
+    "thumb": "cheffie/wk-4-39-preview-720.webp",
+    "display": "cheffie/wk-4-39-display.webp"
+  },
+  {
+    "id": "Week-1-40",
+    "series": "business",
+    "week": 1,
+    "title": "The cost of a best-selling dish",
+    "src": "cheffie/Week-1-40.webp",
+    "thumb": "cheffie/Week-1-40-preview-720.webp",
+    "display": "cheffie/Week-1-40-display.webp"
+  },
+  {
+    "id": "wk-2-41",
+    "series": "business",
+    "week": 2,
+    "title": "The price of empty seats",
+    "src": "cheffie/wk-2-41.webp",
+    "thumb": "cheffie/wk-2-41-preview-720.webp",
+    "display": "cheffie/wk-2-41-display.webp"
+  },
+  {
+    "id": "wk-3-42",
+    "series": "business",
+    "week": 3,
+    "title": "A shorter menu",
+    "src": "cheffie/wk-3-42.webp",
+    "thumb": "cheffie/wk-3-42-preview-720.webp",
+    "display": "cheffie/wk-3-42-display.webp"
+  },
+  {
+    "id": "wk-4-43",
+    "series": "business",
+    "week": 4,
+    "title": "The cost of the box",
+    "src": "cheffie/wk-4-43.webp",
+    "thumb": "cheffie/wk-4-43-preview-720.webp",
+    "display": "cheffie/wk-4-43-display.webp"
+  },
+  {
+    "id": "Week-1-44",
+    "series": "debate",
+    "week": 1,
+    "title": "Cast iron or stainless steel?",
+    "src": "cheffie/Week-1-44.webp",
+    "thumb": "cheffie/Week-1-44-preview-720.webp",
+    "display": "cheffie/Week-1-44-display.webp"
+  },
+  {
+    "id": "wk-2-45",
+    "series": "debate",
+    "week": 2,
+    "title": "One item leaves the breakfast plate",
+    "src": "cheffie/wk-2-45.webp",
+    "thumb": "cheffie/wk-2-45-preview-720.webp",
+    "display": "cheffie/wk-2-45-display.webp"
+  },
+  {
+    "id": "wk-3-47",
+    "series": "debate",
+    "week": 3,
+    "title": "Scallops and cheese",
+    "src": "cheffie/wk-3-47.webp",
+    "thumb": "cheffie/wk-3-47-preview-720.webp",
+    "display": "cheffie/wk-3-47-display.webp"
+  },
+  {
+    "id": "wk-4-46",
+    "series": "debate",
+    "week": 4,
+    "title": "Carbon steel or German workhorse?",
+    "src": "cheffie/wk-4-46.webp",
+    "thumb": "cheffie/wk-4-46-preview-720.webp",
+    "display": "cheffie/wk-4-46-display.webp"
+  },
+  {
+    "id": "Week-1-48",
+    "series": "product",
+    "week": 1,
+    "title": "Food and checkout",
+    "src": "cheffie/Week-1-48.webp",
+    "thumb": "cheffie/Week-1-48-preview-720.webp",
+    "display": "cheffie/Week-1-48-display.webp"
+  },
+  {
+    "id": "wk-2-49",
+    "series": "product",
+    "week": 2,
+    "title": "The menu drop",
+    "src": "cheffie/wk-2-49.webp",
+    "thumb": "cheffie/wk-2-49-preview-720.webp",
+    "display": "cheffie/wk-2-49-display.webp"
+  },
+  {
+    "id": "wk-3-51",
+    "series": "product",
+    "week": 3,
+    "title": "Wholesale invoices",
+    "src": "cheffie/wk-3-51.webp",
+    "thumb": "cheffie/wk-3-51-preview-720.webp",
+    "display": "cheffie/wk-3-51-display.webp"
+  },
+  {
+    "id": "wk-4-50",
+    "series": "product",
+    "week": 4,
+    "title": "Events and deposits",
+    "src": "cheffie/wk-4-50.webp",
+    "thumb": "cheffie/wk-4-50-preview-720.webp",
+    "display": "cheffie/wk-4-50-display.webp"
+  }
+]

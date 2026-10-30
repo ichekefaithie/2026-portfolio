@@ -1,0 +1,149 @@
+{
+  "categories": [
+    {
+      "title": "Product design & product engineering",
+      "projects": [
+        {
+          "id": "locked",
+          "title": "LockIn",
+          "description": "Big plans meet the people who help you stick to them.",
+          "art": "locked",
+          "mockup": true,
+          "stacks": [
+            "figma"
+          ],
+          "href": "lockedin.html"
+        },
+        {
+          "id": "eden-app",
+          "title": "Eden app",
+          "description": "A little window shopping. A very full bag.",
+          "art": "pending",
+          "mockup": true,
+          "href": "eden.html",
+          "stacks": [
+            "react",
+            "expo"
+          ]
+        },
+        {
+          "id": "straw",
+          "title": "Straw",
+          "description": "There’s more to it than ‘send’.",
+          "image": "straw/cover-1080.webp",
+          "mockup": false,
+          "href": "straw.html",
+          "stacks": [
+            "figma"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Website design & development",
+      "projects": [
+        {
+          "id": "eden-web",
+          "title": "Eden",
+          "description": "From “just looking” to checking out.",
+          "image": "project-assets/eden-web.jpg",
+          "mockup": true,
+          "href": "eden.html",
+          "stacks": [
+            "react",
+            "nextdotjs"
+          ]
+        },
+        {
+          "id": "sod",
+          "title": "School of Destiny",
+          "description": "A bold welcome, with somewhere to go next.",
+          "image": "project-assets/sod.jpg",
+          "stacks": [
+            "figma",
+            "nextdotjs"
+          ],
+          "href": "school-of-destiny.html",
+          "art": "sod/cover-v3-1080.webp"
+        },
+        {
+          "id": "gtim",
+          "title": "GTIM",
+          "description": "A mission with somewhere to go. Designed in Figma, built in Framer.",
+          "art": "gtim/cover-v2-1080.webp",
+          "stacks": [
+            "figma",
+            "framer"
+          ],
+          "href": "gtim.html"
+        }
+      ]
+    },
+    {
+      "title": "Brand identity & flyers",
+      "projects": [
+        {
+          "id": "cheffie",
+          "title": "EatCheffie",
+          "description": "Twenty flyers. Plenty of appetite.",
+          "stacks": [],
+          "image": "cheffie/cover-outdoor-1536.webp",
+          "href": "eatcheffie.html"
+        },
+        {
+          "id": "pharmora",
+          "title": "Pharmora",
+          "description": "A lot to say. A small place to say it.",
+          "stacks": [],
+          "href": "pharmora.html",
+          "image": "pharmora/cover-v2-1080.webp"
+        },
+        {
+          "id": "greenplus",
+          "title": "Greenplus",
+          "description": "A pharmacy with a look of its own.",
+          "stacks": [],
+          "href": "greenplus.html",
+          "image": "greenplus/cover-v2-1080.webp"
+        }
+      ]
+    },
+    {
+      "title": "Motion shenanigans",
+      "projects": [
+        {
+          "id": "world-cup",
+          "title": "The World Cup, according to me",
+          "description": "So, I made a World Cup animation. Naturally, Ronaldo got the lead. The full motion montage is at the end.",
+          "video": "motion/world-cup.mp4",
+          "poster": "motion/world-cup.jpg",
+          "ratio": 1
+        },
+        {
+          "id": "whatsapp",
+          "title": "Plans leave the group chat",
+          "description": "A WhatsApp ad that gets the conversation moving, with messages, invitations, and plans worth showing up for.",
+          "video": "motion/whatsapp.mp4",
+          "poster": "motion/whatsapp.jpg",
+          "ratio": 1.8181818181818181
+        },
+        {
+          "id": "radar",
+          "title": "Anyone out there?",
+          "description": "A looping radar sweep, made with light, circles, and very good timing. Still keeping an eye out.",
+          "video": "motion/radar.mp4",
+          "poster": "motion/radar.jpg",
+          "ratio": 1
+        },
+        {
+          "id": "thought-loop",
+          "title": "A little thought loop",
+          "description": "Food, home, you. A colourful loop for a mind that likes to wander.",
+          "video": "motion/thought-loop.mp4",
+          "poster": "motion/thought-loop.jpg",
+          "ratio": 2.2222222222222223
+        }
+      ]
+    }
+  ]
+}

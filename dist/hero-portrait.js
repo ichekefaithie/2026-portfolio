@@ -1,0 +1,1 @@
+(()=>{const strip=document.querySelector('.brand-scroll'),button=document.querySelector('.brand-pause');if(!strip||!button)return;button.addEventListener('click',()=>{const paused=strip.classList.toggle('is-paused');button.setAttribute('aria-pressed',String(paused));button.setAttribute('aria-label',paused?'Play brand logos':'Pause brand logos');});})();
