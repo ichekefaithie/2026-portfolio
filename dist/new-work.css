@@ -3,3 +3,8 @@
 @media(max-width:600px){.new-case .case-lead{padding-top:28px}.new-case .case-lead h1{font-size:65px}.new-case .green-hero h1,.new-case .pharmora-hero h1{font-size:56px}.new-case .case-lead .lede{font-size:27px}.new-case .case-meta{gap:10px 20px;font-size:11px;padding-block:21px}.new-case .opening p{font-size:23px}.new-case .opening p+p{font-size:16px}.new-case .chapter p{font-size:16px}.new-case .identity-pair,.new-case .identity-grid{gap:10px}.new-case .type-board{grid-template-columns:1fr}.new-case .type-spec{min-height:210px}.new-case .swatch{min-height:95px}.new-case .flyer-pair{gap:12px}.new-case .flyer-pair .art-button{padding:9px}.new-case .flyer-wall{gap:10px}.new-case .slide-rail .art-button{flex-basis:86%}.new-case .swipe-heading{align-items:start;flex-direction:column}.new-case .closing{padding-block:45px;margin-top:25px}.art-inspector{padding:14px}.art-inspector .inspector-images:has(img+img){justify-content:flex-start}.art-inspector .inspector-images:has(img+img) img{max-width:90%;max-height:calc(95dvh - 120px)}}
 .new-case .opening{display:block}.new-case .lead-art .art-button img{object-fit:contain}.new-case .next-projects-heading h2{font-size:clamp(32px,4.4vw,58px)}
 .new-case .lead-art img{height:auto}
+
+/* Keep long artwork titles from squeezing the close action into two lines. */
+.art-inspector .inspector-head{align-items:flex-start;gap:16px}
+.art-inspector .inspector-head [data-inspector-title]{min-width:0;flex:1;overflow-wrap:anywhere;line-height:1.45}
+.art-inspector .inspector-head [data-inspector-close]{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;white-space:nowrap;min-width:88px;min-height:44px;padding:10px 16px;font-size:14px;line-height:1.2}
