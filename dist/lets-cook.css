@@ -1,0 +1,20 @@
+/* Shared contact CTA: preserve the site's sage, type, and placement. */
+.contact-cta.cook-cta,.nav .contact-cta.cook-cta,.home-page .hero-contact.cook-cta{min-height:48px;min-width:44px;padding:13px 22px!important;gap:9px!important;border-radius:999px;background:#d4e3d7;color:#132018;border-color:#d4e3d7;font-size:15px!important;font-weight:700;overflow:visible;translate:none;transform:rotate(0);transition:transform 300ms cubic-bezier(.2,.8,.2,1),background-color 150ms ease;touch-action:manipulation}
+.contact-cta.cook-cta::before{display:none}
+.contact-cta.cook-cta .contact-label{display:block!important}
+.contact-cta.cook-cta .contact-icon{display:grid!important;width:24px;height:24px;background:transparent;border-radius:0;overflow:visible;transform:none;transition:none;color:inherit;flex:none}
+.contact-cta.cook-cta .contact-icon svg{width:24px;height:24px;overflow:visible}
+.cook-steam path{opacity:0;transform-origin:center;animation:none}
+.cook-cta.is-steaming .cook-steam path{animation:cook-steam 520ms ease-out both}
+.cook-cta.is-steaming .cook-steam path+path{animation-delay:40ms}
+.contact-cta.cook-cta.is-hovered{transform:rotate(-3deg);background:#e6ede7;color:#132018}
+.contact-cta.cook-cta.is-tapped{animation:cook-tap 560ms cubic-bezier(.2,.8,.2,1) both}
+.contact-cta.cook-cta.is-clicked{animation:cook-press 260ms cubic-bezier(.2,.8,.2,1) both}
+.contact-cta.cook-cta:focus-visible{outline:2px solid #eff3eb;outline-offset:5px}
+#contact{scroll-margin-top:24px}
+@keyframes cook-steam{0%{opacity:0;transform:translate(0,3px)}25%{opacity:.85}65%{opacity:.65}100%{opacity:0;transform:translate(1px,-6px)}}
+@keyframes cook-tap{0%{transform:rotate(0) scale(1)}18%{transform:rotate(-3deg) scale(.96)}42%,72%{transform:rotate(-3deg) scale(1)}100%{transform:rotate(0) scale(1)}}
+@keyframes cook-press{0%,100%{transform:rotate(var(--cook-angle,0deg)) scale(1)}35%{transform:rotate(var(--cook-angle,0deg)) scale(.96)}}
+.cook-cta.is-hovered{--cook-angle:-3deg}
+@media(max-width:767px){.nav .contact-cta.cook-cta{padding:12px 16px!important}.contact-cta.cook-cta{font-size:15px!important}}
+@media(prefers-reduced-motion:reduce){.contact-cta.cook-cta,.contact-cta.cook-cta.is-hovered,.contact-cta.cook-cta.is-tapped,.contact-cta.cook-cta.is-clicked{animation:none;transform:none;transition:none}.cook-cta.is-steaming .cook-steam path{animation:none;opacity:0}}
