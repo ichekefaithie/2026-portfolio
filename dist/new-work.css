@@ -18,3 +18,7 @@
 .art-inspector .inspector-images figure img{display:block;width:100%;max-width:100%;max-height:none;height:auto;object-fit:contain}
 .art-inspector .inspector-images figcaption{padding:12px 0 4px;color:#b8c4ba;font-size:14px;line-height:1.5}
 .art-inspector .inspector-images:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+
+.art-inspector[open]{height:92dvh;max-height:92dvh}
+.art-inspector .inspector-images{flex:1;touch-action:pan-y pinch-zoom}
+.new-case .slide-rail,.new-case .slide-rail .art-button{touch-action:pan-x pan-y pinch-zoom}
