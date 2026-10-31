@@ -24,3 +24,8 @@
 
 /* Give the hero name more weight without changing its scale. */
 .home-page .hero-name{font-weight:700!important;letter-spacing:-.065em!important}
+
+/* Give every destination the same type treatment in the mobile menu. */
+@media(max-width:767px){
+ .home-page .nav nav a,.case-page .nav nav a,.case-page .nav nav a.back{font-size:15px;font-weight:400;line-height:1.2;letter-spacing:normal}
+}
