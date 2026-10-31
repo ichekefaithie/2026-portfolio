@@ -23,4 +23,4 @@
 }
 
 /* Give the hero name more weight without changing its scale. */
-.home-page .hero-name{font-weight:700!important}
+.home-page .hero-name{font-weight:700!important;letter-spacing:-.065em!important}
