@@ -2,7 +2,7 @@
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const hover = matchMedia('(hover: hover) and (pointer: fine)');
   document.querySelectorAll('.cook-cta').forEach(link => {
-    let busy = false, pointerType = '', resetTimer, navigationTimer;
+    let busy = false, pointerType = '', resetTimer, emailTimer;
     const reset = () => {
       clearTimeout(resetTimer);
       link.classList.remove('is-tapped', 'is-clicked', 'is-steaming');
@@ -22,32 +22,23 @@
     link.addEventListener('click', event => {
       if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       if (busy) { event.preventDefault(); return; }
-      const target = link.hash && document.getElementById(link.hash.slice(1));
-      if (target) event.preventDefault();
       const touch = event.detail > 0 && (pointerType === 'touch' || pointerType === 'pen');
       pointerType = '';
-      if (!reduced.matches) {
-        busy = true;
-        link.classList.remove('is-steaming');
-        // Restart the same two SVG wisps, with no accumulating animation instances.
-        void link.offsetWidth;
-        link.classList.add('is-steaming', touch ? 'is-tapped' : 'is-clicked');
-        resetTimer = setTimeout(reset, 560);
+      if (reduced.matches) return; // Native mail link, with no decorative movement or delay.
+      busy = true;
+      link.classList.remove('is-steaming');
+      void link.offsetWidth;
+      link.classList.add('is-steaming', touch ? 'is-tapped' : 'is-clicked');
+      resetTimer = setTimeout(reset, 560);
+      if (touch) {
+        event.preventDefault();
+        // Let the single tap sequence finish, then open the email action directly.
+        clearTimeout(emailTimer);
+        emailTimer = setTimeout(() => { window.location.href = link.href; }, 560);
       }
-      if (target) {
-        const navigate = () => {
-          target.scrollIntoView({ behavior: reduced.matches ? 'instant' : 'smooth', block: 'start' });
-          history.replaceState(null, '', link.hash);
-          // Place keyboard focus at the destination without a second scroll.
-          if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
-          target.focus({ preventScroll: true });
-        };
-        clearTimeout(navigationTimer);
-        // A short head start makes the tap visible before the button scrolls away.
-        navigationTimer = setTimeout(navigate, touch && !reduced.matches ? 180 : 0);
-      }
+      // Desktop and keyboard activation retain native mailto behavior.
     });
     reduced.addEventListener('change', () => { reset(); link.classList.remove('is-hovered'); });
-    window.addEventListener('pagehide', () => { reset(); clearTimeout(navigationTimer); });
+    window.addEventListener('pagehide', () => { reset(); clearTimeout(emailTimer); });
   });
 })();
